@@ -8,4 +8,4 @@
     android:widgetCategory="home_screen"
     android:initialLayout="@layout/jam_widget"
     android:previewImage="@drawable/ic_clock_preview"
-    android:updatePeriodMillis="0" />
+    android:updatePeriodMillis="1800000" />

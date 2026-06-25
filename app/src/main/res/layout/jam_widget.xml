@@ -2,14 +2,29 @@
 <FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:background="@android:color/transparent"
     android:padding="6dp">
 
     <AnalogClock
+        android:id="@+id/clock_light"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
         android:layout_gravity="center"
-        android:dial="@drawable/dial"
-        android:hand_hour="@drawable/hand_hour"
-        android:hand_minute="@drawable/hand_minute" />
+        android:background="@android:color/transparent"
+        android:dial="@drawable/dial_light"
+        android:hand_hour="@drawable/hand_hour_light"
+        android:hand_minute="@drawable/hand_minute_light"
+        android:visibility="gone" />
+
+    <AnalogClock
+        android:id="@+id/clock_dark"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_gravity="center"
+        android:background="@android:color/transparent"
+        android:dial="@drawable/dial_dark"
+        android:hand_hour="@drawable/hand_hour_dark"
+        android:hand_minute="@drawable/hand_minute_dark"
+        android:visibility="gone" />
 
 </FrameLayout>

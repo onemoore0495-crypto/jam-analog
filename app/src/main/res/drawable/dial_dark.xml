@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="240dp" android:height="240dp"
+    android:viewportWidth="240" android:viewportHeight="240">
+    <group android:rotation="0" android:pivotX="120" android:pivotY="120">
+        <path android:fillColor="#1A1A1A" android:pathData="M114,16 h12 v24 h-12 z"/>
+    </group>
+    <group android:rotation="30" android:pivotX="120" android:pivotY="120">
+        <path android:fillColor="#1A1A1A" android:pathData="M116,18 h8 v20 h-8 z"/>
+    </group>
+    <group android:rotation="60" android:pivotX="120" android:pivotY="120">
+        <path android:fillColor="#1A1A1A" android:pathData="M116,18 h8 v20 h-8 z"/>
+    </group>
+    <group android:rotation="90" android:pivotX="120" android:pivotY="120">
+        <path android:fillColor="#1A1A1A" android:pathData="M114,16 h12 v24 h-12 z"/>
+    </group>
+    <group android:rotation="120" android:pivotX="120" android:pivotY="120">
+        <path android:fillColor="#1A1A1A" android:pathData="M116,18 h8 v20 h-8 z"/>
+    </group>
+    <group android:rotation="150" android:pivotX="120" android:pivotY="120">
+        <path android:fillColor="#1A1A1A" android:pathData="M116,18 h8 v20 h-8 z"/>
+    </group>
+    <group android:rotation="180" android:pivotX="120" android:pivotY="120">
+        <path android:fillColor="#1A1A1A" android:pathData="M114,16 h12 v24 h-12 z"/>
+    </group>
+    <group android:rotation="210" android:pivotX="120" android:pivotY="120">
+        <path android:fillColor="#1A1A1A" android:pathData="M116,18 h8 v20 h-8 z"/>
+    </group>
+    <group android:rotation="240" android:pivotX="120" android:pivotY="120">
+        <path android:fillColor="#1A1A1A" android:pathData="M116,18 h8 v20 h-8 z"/>
+    </group>
+    <group android:rotation="270" android:pivotX="120" android:pivotY="120">
+        <path android:fillColor="#1A1A1A" android:pathData="M114,16 h12 v24 h-12 z"/>
+    </group>
+    <group android:rotation="300" android:pivotX="120" android:pivotY="120">
+        <path android:fillColor="#1A1A1A" android:pathData="M116,18 h8 v20 h-8 z"/>
+    </group>
+    <group android:rotation="330" android:pivotX="120" android:pivotY="120">
+        <path android:fillColor="#1A1A1A" android:pathData="M116,18 h8 v20 h-8 z"/>
+    </group>
+    <path android:fillColor="#1A1A1A" android:pathData="M113,120 a7,7 0 1 1 14,0 a7,7 0 1 1 -14,0 z"/>
+</vector>
